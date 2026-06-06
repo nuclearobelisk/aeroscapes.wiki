@@ -25,6 +25,7 @@ Aeroscapes includes a massive expansion of farming and food automation:
 |Garlic|<ul><li>Wild Garlic plants in temperate biomes</li><li>Villages</li></ul>|Veggies Delight
 |Sweet Potato|<ul><li>Wild Sweet Potato plants in Taiga biomes</li><li>Villages</li></ul>|Veggies Delight
 |Turnip|<ul><li>Wild Turnip plants beside aquifers</li><li>Villages</li></ul>|Veggies Delight
+|Desert Turnip|<ul><li>Rarer arid biomes</li></ul>|Veggies Delight
 |Zucchini|<ul><li>Wild Zucchini plants in savanna biomes</li><li>Villages</li></ul>|Veggies Delight
 |Eggplant|<ul><li>Wild Eggplants in jungle biomes</li></ul>|Cultural Delights
 |Avocado|<ul><li>Avocado Trees in jungle biomes</li></ul>|Cultural Delights

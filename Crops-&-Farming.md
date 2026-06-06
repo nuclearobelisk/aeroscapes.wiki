@@ -7,6 +7,9 @@ Aeroscapes includes a massive expansion of farming and food automation:
 |Wheat|<ul><li>Wheat Seeds dropped from Tall Grass blocks</li><li>Villages</li></ul>|Minecraft
 |Carrot|<ul><li>Wild Carrot plants in temperate biomes</li><li>Rare drop from Zombies</li><li>Villages</li></ul>|Minecraft
 |Potato|<ul><li>Wild Potato plants in cold biomes</li><li>Rare drop from Zombies</li><li>Villages</li></ul>|Minecraft
+|Sugar Cane|<ul><li>Across the Aeroscapes, especially near aquifers.</li></ul>|Minecraft
+|Cactus|<ul><li>Arid biomes</li></ul>|Minecraft
+|Flax|<ul><li>Flax plants across the Aeroscapes</li><li>Villages</li></ul>|Supplementaries
 |Sweet Berries|<ul><li>Sweet Berry bushes in taiga biomes</li><li>Villages</li></ul>|Minecraft
 |Glow Berries|<ul><li>Glow Berry vines beneath most landmasses</li></ul>|Minecraft
 |Beetroot|<ul><li>Villages</li></ul>|Minecraft
@@ -27,8 +30,9 @@ Aeroscapes includes a massive expansion of farming and food automation:
 |Avocado|<ul><li>Avocado Trees in jungle biomes</li></ul>|Cultural Delights
 |Corn|<ul><li>Wild Corn plants in plains biomes</li></ul>|Cultural Delights
 |Cucumber|<ul><li>Wild Cucumber plants in swamp biomes</li></ul>|Cultural Delights
+|Coconut|<ul><li>Coconut trees near aquifers in arid biomes</li></ul>|Crabber's Delight
 |Blueberries|<ul><li>Blueberry Bushes in most biomes</li></ul>|Hearth & Harvest
-|Raspberry|<ul><li>Raspberry Bushes in most biomes</li></ul>|Hearth & Harvest
+|Raspberries|<ul><li>Raspberry Bushes in most biomes</li></ul>|Hearth & Harvest
 |Red Grapes|<ul><li>Wild Red Grape plants in hot biomes</li></ul>|Hearth & Harvest
 |Green Grapes|<ul><li>Wild Green Grape plants in cold biomes</li></ul>|Hearth & Harvest
 |Cherries|<ul><li>Cherry Leaves</li></ul>|Hearth & Harvest
